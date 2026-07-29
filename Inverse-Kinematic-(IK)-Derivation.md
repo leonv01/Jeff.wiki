@@ -8,7 +8,8 @@ Because the coxa is fixed, we calculate the horizontal angle $\theta_1$ from the
 2. Use $\arctan$ to find the angle of the resulting vector.
 3. Calculate $L$, which is the total horizontal distance from the yaw joint to the target foot.
 
-<img width="784" height="790" alt="image" src="https://github.com/user-attachments/assets/99711b9a-d106-494d-afd2-656e580c1761" />
+<img width="784" height="790" alt="image" src="https://github.com/user-attachments/assets/d8d0cc67-a20f-49a0-ad24-9213aba4b8a8" />
+
 
 Formulas:
 - $\theta_1 = \arctan(y_t, y_x)$
